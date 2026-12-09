@@ -5,6 +5,36 @@ Employee attrition poses a significant challenge for organizations, leading to i
 
 This project applies **machine learning techniques** to predict employee attrition using structured HR data. The focus is on building reliable predictive models and extracting **interpretable insights** that can support data-driven decision-making in human resource management.
 
+## Live Interactive Demo
+
+[![Live Demo](https://img.shields.io/badge/Live_Demo-Workforce_Intelligence-087F83?style=for-the-badge&logo=streamlit&logoColor=white)](https://employee-retention-xai.streamlit.app/)
+
+An interactive workforce analytics platform combining predictive
+machine learning, employee retention analysis and Explainable AI.
+
+### Interactive Features
+
+- Workforce analytics and attrition trends
+- Interactive data exploration and filtering
+- Hypothetical scenario comparison
+- Random Forest feature importance
+- What-if sensitivity analysis
+- ROC curve and confusion matrix
+- Model performance evaluation
+
+### Model Performance
+
+| Metric | Result |
+|---|---:|
+| Dataset records | 4,653 |
+| Random Forest trees | 200 |
+| Test accuracy | 82.81% |
+| ROC-AUC | 83.57% |
+| Attrition precision | 81.41% |
+| Attrition recall | 64.79% |
+
+**Disclaimer:** This application is intended for educational and
+research purposes, not real-world individual employment decisions.
 ---
 
 ## Problem Statement
